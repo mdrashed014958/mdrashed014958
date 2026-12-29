@@ -4,6 +4,12 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mdrashed014958&color=blue&style=flat-square" alt="Profile Views" />
 </p>
+<p align="center">
+  <img src="rashaduzzaman-rakat-ali.jpg" alt="Rashaduzzaman Rakat Ali - WordPress Security Specialist and Ethical Hacker" width="200">
+</p>
+
+
+
 
 ---
 
